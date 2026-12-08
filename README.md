@@ -28,7 +28,7 @@ Hi there! I'm a plant ecologist and environmental data scientist based in Cusco,
 
 ### 📦 R Packages on CRAN
 <!-- CRAN-STATS:START -->
-**📦 Descargas CRAN** · Total histórico: **116,967** · Último mes: **7,096** · _Actualizado: 2026-12-07_
+**📦 Descargas CRAN** · Total histórico: **116,967** · Último mes: **7,096** · _Actualizado: 2026-12-08_
 
 | Paquete | Descargas totales | Último mes | Última semana |
 |---|---:|---:|---:|
