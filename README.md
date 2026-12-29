@@ -28,25 +28,25 @@ Hi there! I'm a plant ecologist and environmental data scientist based in Cusco,
 
 ### 📦 R Packages on CRAN
 <!-- CRAN-STATS:START -->
-**📦 Descargas CRAN** · Total histórico: **122,087** · Último mes: **6,759** · _Actualizado: 2026-12-28_
+**📦 Descargas CRAN** · Total histórico: **122,381** · Último mes: **6,885** · _Actualizado: 2026-12-29_
 
 | Paquete | Descargas totales | Último mes | Última semana |
 |---|---:|---:|---:|
-| [peruflorads43](https://cran.r-project.org/package=peruflorads43) | 23,067 | 484 | 154 |
-| [ppendemic](https://cran.r-project.org/package=ppendemic) | 15,809 | 689 | 162 |
-| [avesperu](https://cran.r-project.org/package=avesperu) | 14,556 | 620 | 184 |
-| [iucnr](https://cran.r-project.org/package=iucnr) | 12,964 | 491 | 176 |
-| [geoperu](https://cran.r-project.org/package=geoperu) | 8,571 | 411 | 138 |
-| [redbookperu](https://cran.r-project.org/package=redbookperu) | 7,863 | 488 | 141 |
-| [mtsta](https://cran.r-project.org/package=mtsta) | 7,209 | 395 | 155 |
-| [perutimber](https://cran.r-project.org/package=perutimber) | 7,022 | 370 | 114 |
-| [reptiledb.data](https://cran.r-project.org/package=reptiledb.data) | 5,897 | 455 | 176 |
-| [fuzzystring](https://cran.r-project.org/package=fuzzystring) | 4,231 | 510 | 234 |
-| [rmdd](https://cran.r-project.org/package=rmdd) | 3,967 | 441 | 142 |
-| [wcvpmatch](https://cran.r-project.org/package=wcvpmatch) | 3,619 | 453 | 123 |
-| [reptiledbr](https://cran.r-project.org/package=reptiledbr) | 2,657 | 373 | 184 |
-| [perumammals](https://cran.r-project.org/package=perumammals) | 2,602 | 327 | 111 |
-| [tidyttmoment](https://cran.r-project.org/package=tidyttmoment) | 2,053 | 252 | 102 |
+| [peruflorads43](https://cran.r-project.org/package=peruflorads43) | 23,084 | 486 | 148 |
+| [ppendemic](https://cran.r-project.org/package=ppendemic) | 15,820 | 692 | 154 |
+| [avesperu](https://cran.r-project.org/package=avesperu) | 14,569 | 622 | 180 |
+| [iucnr](https://cran.r-project.org/package=iucnr) | 12,988 | 502 | 180 |
+| [geoperu](https://cran.r-project.org/package=geoperu) | 8,584 | 412 | 116 |
+| [redbookperu](https://cran.r-project.org/package=redbookperu) | 7,872 | 485 | 131 |
+| [mtsta](https://cran.r-project.org/package=mtsta) | 7,233 | 409 | 154 |
+| [perutimber](https://cran.r-project.org/package=perutimber) | 7,050 | 389 | 124 |
+| [reptiledb.data](https://cran.r-project.org/package=reptiledb.data) | 5,912 | 460 | 151 |
+| [fuzzystring](https://cran.r-project.org/package=fuzzystring) | 4,266 | 538 | 211 |
+| [rmdd](https://cran.r-project.org/package=rmdd) | 4,029 | 490 | 191 |
+| [wcvpmatch](https://cran.r-project.org/package=wcvpmatch) | 3,632 | 449 | 124 |
+| [reptiledbr](https://cran.r-project.org/package=reptiledbr) | 2,676 | 384 | 145 |
+| [perumammals](https://cran.r-project.org/package=perumammals) | 2,607 | 320 | 98 |
+| [tidyttmoment](https://cran.r-project.org/package=tidyttmoment) | 2,059 | 247 | 90 |
 <!-- CRAN-STATS:END -->
 
 ### Education
